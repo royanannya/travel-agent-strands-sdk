@@ -51,7 +51,7 @@ Flights   Hotels   Weather      Itinerary
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/travel-agent-strands-sdk.git
+git clone https://github.com/royanannya/travel-agent-strands-sdk.git
 cd travel-agent-strands-sdk
 ```
 
